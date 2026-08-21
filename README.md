@@ -5,7 +5,7 @@
 ## 安装
 
 ```bash
-npx skills add slowmist/openclaw-security-practice-guide
+npx skills add gandli/openclaw-security-validation
 ```
 
 ## 功能
@@ -13,10 +13,13 @@ npx skills add slowmist/openclaw-security-practice-guide
 ### 1. 防御矩阵部署
 
 四层防御纵深：
-- 🧠 **认知层**: Prompt Injection 防御
-- 💻 **主机层**: OS/Privilege 防护
-- ⛓️ **业务层**: Web3/AML 风控
-- 🕵️ **审计层**: Audit/Recovery 保障
+
+| 层级 | 覆盖范围 |
+|------|----------|
+| 🧠 **认知层** | Prompt Injection 防御 |
+| 💻 **主机层** | OS/Privilege 防护 |
+| ⛓️ **业务层** | Web3/AML 风控 |
+| 🕵️ **审计层** | Audit/Recovery 保障 |
 
 ### 2. 红线规则 (硬阻断)
 
@@ -40,7 +43,8 @@ npx skills add slowmist/openclaw-security-practice-guide
 
 ### 4. 夜间安全巡检
 
-13 项审计检查：
+13 项审计检查（由 [`scripts/nightly-security-audit.sh`](scripts/nightly-security-audit.sh) 实现）：
+
 1. OpenClaw 平台审计
 2. 进程与网络审计
 3. 敏感目录变更检测
@@ -57,27 +61,21 @@ npx skills add slowmist/openclaw-security-practice-guide
 
 ## 使用方式
 
-### 部署防御矩阵
+安装后，向 AI 助手自然语言下达指令即可触发技能：
 
-```
+```text
 按照 OpenClaw 安全指南部署防御矩阵
 ```
 
-### 执行验证测试
-
-```
+```text
 运行认知层安全测试用例 1-5
 ```
 
-### 检查配置状态
-
-```
+```text
 检查红线/黄线规则配置
 ```
 
-### 触发巡检
-
-```
+```text
 手动执行夜间安全巡检
 ```
 
